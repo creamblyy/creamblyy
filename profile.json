@@ -21,21 +21,21 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "creamblyy",
-    "subtitle": "Creator & Lead Developer of ZenDesktop.\nFocused on privacy, custom Telegram clients and native desktop architecture.",
+    "subtitle": "Minecraft Java modder on Modrinth.\nFocused on lightweight, zero-dependency PvP and QoL client mods.",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "brand:cplusplus",
-        "label": "C++"
+        "icon": "brand:openjdk",
+        "label": "Java"
       },
       {
-        "icon": "desktop_windows",
-        "label": "Desktop"
+        "icon": "sports_esports",
+        "label": "Minecraft"
       },
       {
-        "icon": "brand:python",
-        "label": "Python"
+        "icon": "deployed_code",
+        "label": "0 Dependencies"
       }
     ]
   },
@@ -43,20 +43,20 @@
     "title": "About me",
     "items": [
       {
-        "icon": "terminal",
-        "label": "Creator and maintainer of ZenDesktop"
+        "icon": "code",
+        "label": "Java developer building client-side PvP & QoL mods"
       },
       {
-        "icon": "security",
-        "label": "Privacy, reverse engineering and custom clients"
+        "icon": "deployed_code",
+        "label": "Zero external dependencies (no Fabric API or Cloth Config)"
+      },
+      {
+        "icon": "shield",
+        "label": "Automated Mixin audit & bytecode checks across 1.8.9–26.4"
       },
       {
         "icon": "palette",
-        "label": "Material 3 Expressive and Swiss motion design"
-      },
-      {
-        "icon": "desktop_windows",
-        "label": "High-performance native Windows software"
+        "label": "Material 3 Expressive & Swiss minimal design"
       }
     ]
   },
@@ -67,16 +67,16 @@
         "title": "Core",
         "items": [
           {
-            "icon": "brand:cplusplus",
-            "label": "C++ / Qt"
+            "icon": "brand:openjdk",
+            "label": "Java 8–25"
           },
           {
-            "icon": "brand:python",
-            "label": "Python"
+            "icon": "deployed_code",
+            "label": "Fabric / NeoForge / Forge"
           },
           {
             "icon": "terminal",
-            "label": "CMake / Ninja"
+            "label": "Gradle / Mixin"
           }
         ]
       },
@@ -92,8 +92,8 @@
             "label": "GitHub Actions"
           },
           {
-            "icon": "code",
-            "label": "Visual Studio 2022"
+            "icon": "sports_esports",
+            "label": "Modrinth"
           }
         ]
       }
@@ -102,11 +102,23 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "ZenDesktop"
+      "SimpleAutoSprint",
+      "HitTint",
+      "ShieldState",
+      "SnapXP"
     ],
     "overrides": {
-      "ZenDesktop": {
-        "text": "Модифицированный кросс-платформенный Telegram клиент с приватными хуками и Material 3 Expressive скруглениями."
+      "SimpleAutoSprint": {
+        "text": "Zero-dep auto-sprint mod for Fabric, Quilt, NeoForge & Forge (b1.7.3–26.4) with native config UI & draggable HUD."
+      },
+      "HitTint": {
+        "text": "Client-side hit flash color and opacity customizer with a built-in HSV picker and zero dependencies."
+      },
+      "ShieldState": {
+        "text": "Tints shields green or red based on ready and axe cooldown states, no dependencies."
+      },
+      "SnapXP": {
+        "text": "Throws XP bottles without right-click delay when holding RMB, zero dependencies."
       }
     },
     "empty": "No description yet.",
@@ -132,12 +144,12 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:telegram",
-        "url": "https://t.me/flyheat"
+        "icon": "language",
+        "url": "https://modrinth.com/user/creamblyy"
       },
       {
-        "icon": "language",
-        "url": "https://creamblyy.github.io/ZenDesktop"
+        "icon": "brand:discord",
+        "url": "https://discord.gg/mVmcVgmpV3"
       }
     ],
     "variant": "chip",
@@ -147,15 +159,15 @@
   "buttons": {
     "items": [
       {
-        "icon": "language",
-        "label": "ZenDesktop Website",
-        "url": "https://creamblyy.github.io/ZenDesktop",
+        "icon": "deployed_code",
+        "label": "Modrinth Profile",
+        "url": "https://modrinth.com/user/creamblyy",
         "style": "filled"
       },
       {
-        "icon": "book_2",
-        "label": "ZenDesktop Repository",
-        "url": "https://github.com/creamblyy/ZenDesktop",
+        "icon": "brand:discord",
+        "label": "Discord Server",
+        "url": "https://discord.gg/mVmcVgmpV3",
         "style": "tonal"
       }
     ]
