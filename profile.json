@@ -26,7 +26,7 @@
     "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "brand:openjdk",
+        "icon": "code",
         "label": "Java"
       },
       {
@@ -67,7 +67,7 @@
         "title": "Core",
         "items": [
           {
-            "icon": "brand:openjdk",
+            "icon": "code",
             "label": "Java 8–25"
           },
           {
