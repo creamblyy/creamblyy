@@ -1,5 +1,5 @@
 {
- "key": "ceef7617",
+ "key": "1c4d9398",
  "stars": 0,
  "contributions": 144,
  "repos": 6,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
